@@ -1,0 +1,15 @@
+/app/ScientificCalculator/bin/Debug/net8.0/ScientificCalculator
+/app/ScientificCalculator/bin/Debug/net8.0/ScientificCalculator.deps.json
+/app/ScientificCalculator/bin/Debug/net8.0/ScientificCalculator.runtimeconfig.json
+/app/ScientificCalculator/bin/Debug/net8.0/ScientificCalculator.dll
+/app/ScientificCalculator/bin/Debug/net8.0/ScientificCalculator.pdb
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.AssemblyInfoInputs.cache
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.AssemblyInfo.cs
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.csproj.CoreCompileInputs.cache
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.sourcelink.json
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.dll
+/app/ScientificCalculator/obj/Debug/net8.0/refint/ScientificCalculator.dll
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.pdb
+/app/ScientificCalculator/obj/Debug/net8.0/ScientificCalculator.genruntimeconfig.cache
+/app/ScientificCalculator/obj/Debug/net8.0/ref/ScientificCalculator.dll
